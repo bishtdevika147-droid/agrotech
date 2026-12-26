@@ -1,0 +1,181 @@
+region,season,crop,pest,incidence_index,severity,reported_cases
+North Plains,Kharif,Rice,Stem borer,61.07,High,20
+North Plains,Kharif,Wheat,Aphid,47.31,Moderate,28
+North Plains,Kharif,Maize,Fall armyworm,55.05,Moderate,35
+North Plains,Kharif,Cotton,Pink bollworm,39.22,Moderate,16
+North Plains,Kharif,Sugarcane,Top borer,45.31,Moderate,33
+North Plains,Kharif,Soybean,Girdle beetle,27.98,Low,20
+North Plains,Kharif,Groundnut,Leaf miner,44.5,Moderate,36
+North Plains,Kharif,Millet,Shoot fly,65.11,High,31
+North Plains,Kharif,Pulses,Pod borer,48.34,Moderate,30
+North Plains,Kharif,Tomato,Whitefly,56.73,High,41
+North Plains,Rabi,Rice,Stem borer,63.74,High,36
+North Plains,Rabi,Wheat,Aphid,53.94,Moderate,33
+North Plains,Rabi,Maize,Fall armyworm,53.05,Moderate,31
+North Plains,Rabi,Cotton,Pink bollworm,63.74,High,40
+North Plains,Rabi,Sugarcane,Top borer,46.51,Moderate,33
+North Plains,Rabi,Soybean,Girdle beetle,59.88,High,38
+North Plains,Rabi,Groundnut,Leaf miner,67.1,High,35
+North Plains,Rabi,Millet,Shoot fly,41.02,Moderate,18
+North Plains,Rabi,Pulses,Pod borer,37.91,Low,33
+North Plains,Rabi,Tomato,Whitefly,36.51,Low,24
+North Plains,Zaid,Rice,Stem borer,43.55,Moderate,27
+North Plains,Zaid,Wheat,Aphid,41.38,Moderate,26
+North Plains,Zaid,Maize,Fall armyworm,48.37,Moderate,26
+North Plains,Zaid,Cotton,Pink bollworm,46.0,Moderate,36
+North Plains,Zaid,Sugarcane,Top borer,51.79,Moderate,31
+North Plains,Zaid,Soybean,Girdle beetle,52.32,Moderate,30
+North Plains,Zaid,Groundnut,Leaf miner,56.4,High,34
+North Plains,Zaid,Millet,Shoot fly,20.39,Low,1
+North Plains,Zaid,Pulses,Pod borer,41.13,Moderate,35
+North Plains,Zaid,Tomato,Whitefly,54.33,Moderate,35
+South Plateau,Kharif,Rice,Stem borer,26.38,Low,13
+South Plateau,Kharif,Wheat,Aphid,24.95,Low,12
+South Plateau,Kharif,Maize,Fall armyworm,45.72,Moderate,31
+South Plateau,Kharif,Cotton,Pink bollworm,56.14,High,41
+South Plateau,Kharif,Sugarcane,Top borer,45.55,Moderate,30
+South Plateau,Kharif,Soybean,Girdle beetle,36.71,Low,26
+South Plateau,Kharif,Groundnut,Leaf miner,52.67,Moderate,26
+South Plateau,Kharif,Millet,Shoot fly,28.72,Low,19
+South Plateau,Kharif,Pulses,Pod borer,45.12,Moderate,22
+South Plateau,Kharif,Tomato,Whitefly,32.79,Low,18
+South Plateau,Rabi,Rice,Stem borer,59.91,High,38
+South Plateau,Rabi,Wheat,Aphid,34.41,Low,14
+South Plateau,Rabi,Maize,Fall armyworm,53.85,Moderate,39
+South Plateau,Rabi,Cotton,Pink bollworm,51.82,Moderate,24
+South Plateau,Rabi,Sugarcane,Top borer,51.93,Moderate,31
+South Plateau,Rabi,Soybean,Girdle beetle,30.93,Low,20
+South Plateau,Rabi,Groundnut,Leaf miner,44.19,Moderate,28
+South Plateau,Rabi,Millet,Shoot fly,58.48,High,22
+South Plateau,Rabi,Pulses,Pod borer,30.55,Low,18
+South Plateau,Rabi,Tomato,Whitefly,24.52,Low,14
+South Plateau,Zaid,Rice,Stem borer,47.95,Moderate,33
+South Plateau,Zaid,Wheat,Aphid,14.98,Low,7
+South Plateau,Zaid,Maize,Fall armyworm,40.19,Moderate,25
+South Plateau,Zaid,Cotton,Pink bollworm,43.88,Moderate,28
+South Plateau,Zaid,Sugarcane,Top borer,45.47,Moderate,19
+South Plateau,Zaid,Soybean,Girdle beetle,47.4,Moderate,27
+South Plateau,Zaid,Groundnut,Leaf miner,24.28,Low,12
+South Plateau,Zaid,Millet,Shoot fly,37.8,Low,26
+South Plateau,Zaid,Pulses,Pod borer,44.93,Moderate,28
+South Plateau,Zaid,Tomato,Whitefly,48.89,Moderate,24
+Coastal Delta,Kharif,Rice,Stem borer,79.14,Severe,47
+Coastal Delta,Kharif,Wheat,Aphid,81.15,Severe,46
+Coastal Delta,Kharif,Maize,Fall armyworm,74.83,Severe,49
+Coastal Delta,Kharif,Cotton,Pink bollworm,53.44,Moderate,40
+Coastal Delta,Kharif,Sugarcane,Top borer,84.7,Severe,44
+Coastal Delta,Kharif,Soybean,Girdle beetle,78.48,Severe,41
+Coastal Delta,Kharif,Groundnut,Leaf miner,68.74,High,34
+Coastal Delta,Kharif,Millet,Shoot fly,49.92,Moderate,31
+Coastal Delta,Kharif,Pulses,Pod borer,75.65,Severe,49
+Coastal Delta,Kharif,Tomato,Whitefly,80.13,Severe,37
+Coastal Delta,Rabi,Rice,Stem borer,74.66,Severe,40
+Coastal Delta,Rabi,Wheat,Aphid,70.82,High,44
+Coastal Delta,Rabi,Maize,Fall armyworm,70.81,High,41
+Coastal Delta,Rabi,Cotton,Pink bollworm,74.48,Severe,41
+Coastal Delta,Rabi,Sugarcane,Top borer,64.78,High,42
+Coastal Delta,Rabi,Soybean,Girdle beetle,93.59,Severe,57
+Coastal Delta,Rabi,Groundnut,Leaf miner,77.11,Severe,51
+Coastal Delta,Rabi,Millet,Shoot fly,70.19,High,38
+Coastal Delta,Rabi,Pulses,Pod borer,77.4,Severe,56
+Coastal Delta,Rabi,Tomato,Whitefly,82.31,Severe,47
+Coastal Delta,Zaid,Rice,Stem borer,68.79,High,38
+Coastal Delta,Zaid,Wheat,Aphid,61.42,High,33
+Coastal Delta,Zaid,Maize,Fall armyworm,90.8,Severe,61
+Coastal Delta,Zaid,Cotton,Pink bollworm,58.24,High,34
+Coastal Delta,Zaid,Sugarcane,Top borer,82.85,Severe,52
+Coastal Delta,Zaid,Soybean,Girdle beetle,70.74,High,48
+Coastal Delta,Zaid,Groundnut,Leaf miner,100.0,Severe,62
+Coastal Delta,Zaid,Millet,Shoot fly,68.87,High,50
+Coastal Delta,Zaid,Pulses,Pod borer,55.59,Moderate,32
+Coastal Delta,Zaid,Tomato,Whitefly,90.7,Severe,62
+Central Highlands,Kharif,Rice,Stem borer,54.26,Moderate,31
+Central Highlands,Kharif,Wheat,Aphid,70.73,High,38
+Central Highlands,Kharif,Maize,Fall armyworm,41.92,Moderate,34
+Central Highlands,Kharif,Cotton,Pink bollworm,70.98,High,40
+Central Highlands,Kharif,Sugarcane,Top borer,60.12,High,37
+Central Highlands,Kharif,Soybean,Girdle beetle,62.27,High,31
+Central Highlands,Kharif,Groundnut,Leaf miner,53.53,Moderate,33
+Central Highlands,Kharif,Millet,Shoot fly,67.38,High,39
+Central Highlands,Kharif,Pulses,Pod borer,49.9,Moderate,27
+Central Highlands,Kharif,Tomato,Whitefly,36.5,Low,20
+Central Highlands,Rabi,Rice,Stem borer,48.95,Moderate,26
+Central Highlands,Rabi,Wheat,Aphid,53.81,Moderate,24
+Central Highlands,Rabi,Maize,Fall armyworm,63.72,High,37
+Central Highlands,Rabi,Cotton,Pink bollworm,57.15,High,29
+Central Highlands,Rabi,Sugarcane,Top borer,63.62,High,37
+Central Highlands,Rabi,Soybean,Girdle beetle,89.5,Severe,73
+Central Highlands,Rabi,Groundnut,Leaf miner,34.2,Low,24
+Central Highlands,Rabi,Millet,Shoot fly,39.14,Moderate,25
+Central Highlands,Rabi,Pulses,Pod borer,71.07,High,37
+Central Highlands,Rabi,Tomato,Whitefly,59.82,High,39
+Central Highlands,Zaid,Rice,Stem borer,65.35,High,33
+Central Highlands,Zaid,Wheat,Aphid,53.96,Moderate,27
+Central Highlands,Zaid,Maize,Fall armyworm,55.12,Moderate,40
+Central Highlands,Zaid,Cotton,Pink bollworm,59.64,High,33
+Central Highlands,Zaid,Sugarcane,Top borer,49.14,Moderate,17
+Central Highlands,Zaid,Soybean,Girdle beetle,53.18,Moderate,51
+Central Highlands,Zaid,Groundnut,Leaf miner,49.86,Moderate,32
+Central Highlands,Zaid,Millet,Shoot fly,50.66,Moderate,31
+Central Highlands,Zaid,Pulses,Pod borer,55.92,Moderate,39
+Central Highlands,Zaid,Tomato,Whitefly,54.01,Moderate,30
+Eastern Basin,Kharif,Rice,Stem borer,67.63,High,32
+Eastern Basin,Kharif,Wheat,Aphid,66.55,High,50
+Eastern Basin,Kharif,Maize,Fall armyworm,75.59,Severe,45
+Eastern Basin,Kharif,Cotton,Pink bollworm,61.56,High,35
+Eastern Basin,Kharif,Sugarcane,Top borer,63.83,High,35
+Eastern Basin,Kharif,Soybean,Girdle beetle,64.1,High,46
+Eastern Basin,Kharif,Groundnut,Leaf miner,44.95,Moderate,29
+Eastern Basin,Kharif,Millet,Shoot fly,51.15,Moderate,32
+Eastern Basin,Kharif,Pulses,Pod borer,63.43,High,32
+Eastern Basin,Kharif,Tomato,Whitefly,63.29,High,38
+Eastern Basin,Rabi,Rice,Stem borer,51.08,Moderate,35
+Eastern Basin,Rabi,Wheat,Aphid,84.13,Severe,58
+Eastern Basin,Rabi,Maize,Fall armyworm,50.06,Moderate,25
+Eastern Basin,Rabi,Cotton,Pink bollworm,80.4,Severe,50
+Eastern Basin,Rabi,Sugarcane,Top borer,53.86,Moderate,38
+Eastern Basin,Rabi,Soybean,Girdle beetle,40.86,Moderate,22
+Eastern Basin,Rabi,Groundnut,Leaf miner,62.28,High,28
+Eastern Basin,Rabi,Millet,Shoot fly,58.93,High,30
+Eastern Basin,Rabi,Pulses,Pod borer,64.6,High,38
+Eastern Basin,Rabi,Tomato,Whitefly,63.63,High,44
+Eastern Basin,Zaid,Rice,Stem borer,70.78,High,37
+Eastern Basin,Zaid,Wheat,Aphid,66.18,High,35
+Eastern Basin,Zaid,Maize,Fall armyworm,25.24,Low,17
+Eastern Basin,Zaid,Cotton,Pink bollworm,48.58,Moderate,24
+Eastern Basin,Zaid,Sugarcane,Top borer,67.34,High,38
+Eastern Basin,Zaid,Soybean,Girdle beetle,71.02,High,46
+Eastern Basin,Zaid,Groundnut,Leaf miner,61.06,High,45
+Eastern Basin,Zaid,Millet,Shoot fly,39.62,Moderate,23
+Eastern Basin,Zaid,Pulses,Pod borer,48.32,Moderate,22
+Eastern Basin,Zaid,Tomato,Whitefly,65.56,High,43
+Western Arid,Kharif,Rice,Stem borer,23.39,Low,18
+Western Arid,Kharif,Wheat,Aphid,23.9,Low,11
+Western Arid,Kharif,Maize,Fall armyworm,36.93,Low,26
+Western Arid,Kharif,Cotton,Pink bollworm,18.02,Low,6
+Western Arid,Kharif,Sugarcane,Top borer,13.11,Low,5
+Western Arid,Kharif,Soybean,Girdle beetle,8.28,Low,10
+Western Arid,Kharif,Groundnut,Leaf miner,40.07,Moderate,29
+Western Arid,Kharif,Millet,Shoot fly,18.54,Low,11
+Western Arid,Kharif,Pulses,Pod borer,6.98,Low,8
+Western Arid,Kharif,Tomato,Whitefly,25.08,Low,12
+Western Arid,Rabi,Rice,Stem borer,14.29,Low,14
+Western Arid,Rabi,Wheat,Aphid,11.26,Low,5
+Western Arid,Rabi,Maize,Fall armyworm,36.78,Low,12
+Western Arid,Rabi,Cotton,Pink bollworm,3.86,Low,2
+Western Arid,Rabi,Sugarcane,Top borer,35.95,Low,18
+Western Arid,Rabi,Soybean,Girdle beetle,14.8,Low,11
+Western Arid,Rabi,Groundnut,Leaf miner,31.42,Low,10
+Western Arid,Rabi,Millet,Shoot fly,0.0,Low,0
+Western Arid,Rabi,Pulses,Pod borer,2.07,Low,2
+Western Arid,Rabi,Tomato,Whitefly,12.86,Low,9
+Western Arid,Zaid,Rice,Stem borer,42.35,Moderate,28
+Western Arid,Zaid,Wheat,Aphid,2.65,Low,2
+Western Arid,Zaid,Maize,Fall armyworm,15.91,Low,10
+Western Arid,Zaid,Cotton,Pink bollworm,18.61,Low,10
+Western Arid,Zaid,Sugarcane,Top borer,21.34,Low,17
+Western Arid,Zaid,Soybean,Girdle beetle,21.86,Low,18
+Western Arid,Zaid,Groundnut,Leaf miner,25.19,Low,12
+Western Arid,Zaid,Millet,Shoot fly,8.09,Low,7
+Western Arid,Zaid,Pulses,Pod borer,0.0,Low,0
+Western Arid,Zaid,Tomato,Whitefly,48.86,Moderate,18
