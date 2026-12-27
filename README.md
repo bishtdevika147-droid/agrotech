@@ -41,7 +41,7 @@ Give the engine ten agronomic measurements for a field and it returns:
 
 ---
 
-## 2. Measured results
+## 2. Measured result
 
 Trained on the full reference register: **4,200 field records**, 31 model features
 (10 raw + 21 engineered), 80/20 stratified split, 5-fold cross-validated model selection.
